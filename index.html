@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6dfdf">
+<title>24 días, 24 motivos para sonreír Eboni</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#702b43;--wine2:#8c4058;--rose:#c75d7a;--blush:#f6dcdc;--cream:#fffaf5;--ink:#46333a;--gold:#c7a36a;--muted:#8b747b;--hand:'Caveat','Segoe Script','Bradley Hand',cursive;--serif:'Cormorant Garamond',Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:500 19px/1.6 var(--serif);background:#f6dfdf;overflow-x:hidden}
+:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+
+/* ---------- Fondo parallax ---------- */
+.bg{position:fixed;inset:0;overflow:hidden;z-index:0;pointer-events:none;background:linear-gradient(180deg,#fcf0ea 0%,#f7e1e0 50%,#efd0d7 100%)}
+.layer{position:absolute;left:-4%;top:0;width:108%;will-change:transform}
+.layer>*{position:absolute}
+.layer .blob{border-radius:50%;background:radial-gradient(circle,var(--c) 0%,transparent 68%)}
+.layer i{font-style:normal;line-height:1;color:var(--c);animation:bob 7s ease-in-out infinite alternate}
+@keyframes bob{to{margin-top:-14px}}
+@keyframes twinkle{from{opacity:.55}to{opacity:1}}
+@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.22)}30%{transform:scale(1)}45%{transform:scale(1.14)}}
+@keyframes glow{0%{box-shadow:0 8px 22px #8c405822,0 0 0 0 #e58ca066}100%{box-shadow:0 8px 22px #8c405822,0 0 0 16px #e58ca000}}
+@keyframes unfold{0%{transform:translateY(24px) scale(.9) rotate(-2deg);opacity:0}100%{transform:none;opacity:1}}
+
+.wrap{position:relative;z-index:1;max-width:1040px;margin:auto;padding:0 18px 70px}
+
+/* ---------- Encabezado ---------- */
+.hero{text-align:center;padding:0 10px 10px}
+.garland{display:block;width:min(820px,100%);height:auto;margin:0 auto}
+.garland use{animation:twinkle 2.4s ease-in-out infinite alternate}
+.garland use:nth-of-type(even){animation-delay:1.1s}
+.made{font:700 clamp(22px,4vw,30px)/1 var(--hand);color:var(--wine2);margin:6px 0 0;transform:rotate(-2deg)}
+h1{font:700 clamp(46px,10vw,92px)/.95 var(--hand);color:var(--wine);margin:10px 0 6px;text-shadow:0 2px 0 #fff8,0 8px 30px #c75d7a33}
+h1 svg{width:.62em;height:.62em;vertical-align:-.04em;margin-left:.1em;animation:beat 2.2s infinite}
+.squiggle{display:block;margin:12px auto 18px}
+.subtitle{font-style:italic;font-size:clamp(19px,3vw,23px);line-height:1.6;max-width:600px;margin:0 auto;color:#6d5159}
+.intro{max-width:620px;margin:22px auto 0;text-align:center;font-size:19px;line-height:1.7;color:#6d5159}
+
+.controls{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:26px 0 34px}
+.btn{cursor:pointer;border:2px solid #dfb4bb;background:#fffaf6;color:var(--wine);border-radius:40px;padding:9px 20px;font:600 17px var(--serif);transition:transform .2s,background .2s,box-shadow .2s;box-shadow:0 3px 0 #dfb4bb}
+.btn:hover{background:#fbe9e8;transform:translateY(-2px)}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 #dfb4bb}
+.btn.primary{background:var(--wine);color:#fff;border-color:var(--wine);box-shadow:0 3px 0 #4b1a2c}
+.btn.primary:hover{background:var(--wine2)}
+
+/* ---------- Cajas de regalo ---------- */
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 16px;padding:8px 0}
+.door{--r:0deg;--x:0px;--y:0px;--sc:1;--box:#cdbcc0;--rib:#e6dadc;position:relative;min-height:172px;padding:18px 8px 12px;border:0;border-radius:6px;font:inherit;color:inherit;background:#fffaf4;box-shadow:0 8px 20px #702b4322;display:flex;align-items:center;justify-content:center;transform:translate(var(--x),var(--y)) rotate(var(--r)) scale(var(--sc));transition:transform .45s cubic-bezier(.2,.9,.3,1.25),box-shadow .3s}
+.door:nth-child(odd){--r:-1.4deg}.door:nth-child(even){--r:1.1deg}.door:nth-child(3n){--r:.5deg}
+.door:before{content:"";position:absolute;inset:7px;border:2px dashed #e3bcc2;border-radius:3px;pointer-events:none}
+.door:after{content:"";position:absolute;top:-9px;left:50%;width:58px;height:19px;margin-left:-29px;transform:rotate(-3deg);background:#c7a36a66;border-left:2px dotted #fff9;border-right:2px dotted #fff9}
+.door:nth-child(even):after{background:#e58ca066;transform:rotate(3deg)}
+.in{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;transition:transform .35s cubic-bezier(.2,.9,.3,1.25);transform:translate(var(--ix,0px),var(--iy,0px))}
+.g{width:62px;height:62px;filter:drop-shadow(0 5px 4px #702b4326)}
+.num{font:700 34px/1 var(--hand);color:var(--wine2)}
+.label{font:600 15px/1.2 var(--serif);color:#7b5f67;text-align:center;max-width:150px}
+.lock{position:absolute;right:-14px;top:30px;font-size:15px;filter:grayscale(.3)}
+.door.c0{--box:#c75d7a;--rib:#fff2e6}.door.c1{--box:#8c4058;--rib:#ebcf98}.door.c2{--box:#dcbc7c;--rib:#8c4058}.door.c3{--box:#f2b6c0;--rib:#fffaf5}
+.door.locked{cursor:not-allowed;opacity:.62;--box:#cdbcc0;--rib:#e6dadc;box-shadow:0 4px 10px #702b4314}
+.door.ready{cursor:pointer;animation:glow 2.2s ease-out infinite;background:linear-gradient(160deg,#fffdf9,#fbe3e2)}
+.door.ready .label{color:var(--wine);font-weight:600}
+.door.ready:hover{--sc:1.07;box-shadow:0 18px 34px #702b4338;animation:none}
+.door.ready:active{--sc:.97}
+.door.opened{background:#fff4ee}
+.door.opened .g{filter:drop-shadow(0 3px 3px #c75d7a40)}
+.note{text-align:center;font-style:italic;font-size:17px;color:var(--muted);margin:28px auto 0;max-width:640px}
+.footer{text-align:center;margin:44px auto 0;max-width:620px;color:#7b5f67;font-size:19px;line-height:1.7}
+.footer b{display:block;font:700 30px/1.2 var(--hand);color:var(--wine);margin-top:8px}
+.footer svg{width:26px;height:26px;margin-top:10px;animation:beat 2.2s infinite}
+
+/* ---------- Carta ---------- */
+.modal{display:none;position:fixed;inset:0;background:#3a1a2ab0;backdrop-filter:blur(3px);z-index:5;padding:40px 16px 18px;align-items:center;justify-content:center}
+.modal.show{display:flex}
+.modal.show .panel{animation:unfold .5s cubic-bezier(.2,.8,.3,1) both}
+.panel{position:relative;width:min(580px,100%);max-height:88vh;overflow:auto;background:var(--cream);border-radius:6px;padding:46px 28px 24px;box-shadow:0 24px 70px #1d101a66;border-top:6px solid var(--rose)}
+.seal{position:absolute;left:50%;top:-30px;margin-left:-30px;width:60px;height:60px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#e0758f,#a63a58 70%);box-shadow:0 5px 12px #5a1a2e66;display:grid;place-items:center;z-index:2}
+.seal svg{width:28px;height:28px}
+.close{position:absolute;right:12px;top:10px;border:0;background:transparent;cursor:pointer;font:30px/1 var(--serif);padding:4px 10px;color:var(--muted)}
+.panel .day{font:700 24px/1 var(--hand);color:var(--wine2);text-align:center}
+.panel h2{font:700 clamp(34px,6vw,44px)/1.05 var(--hand);color:var(--wine);margin:8px 0 16px;text-align:center}
+.panel .body{font:500 25px/34px var(--hand);color:#4a3139;white-space:pre-line;background:repeating-linear-gradient(transparent 0 33px,#ecd3d4 33px 34px);background-position:0 6px}
+.panel .small{font-style:italic;font-size:16px;color:var(--muted);margin-top:18px;text-align:center}
+.panel .actions{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:20px}
+
+@media(max-width:700px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 10px}.door{min-height:150px}.g{width:52px;height:52px}.num{font-size:29px}.label{font-size:13px}}
+@media(max-width:420px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.panel{padding:44px 18px 20px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01s!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="heart" viewBox="0 0 64 64"><path d="M32 57C10 41 5 29 5 21 5 12 11 7 18.500 7c6 0 10 4 13.500 9.500C35.500 11 39.500 7 45.500 7 53 7 59 12 59 21c0 8-5 20-27 36Z" fill="var(--hc,#c75d7a)"/></symbol>
+<symbol id="gift" viewBox="0 0 64 64"><rect x="9" y="29" width="46" height="29" rx="4" fill="var(--box)"/><rect x="5" y="20" width="54" height="12" rx="4" fill="var(--box)"/><rect x="5" y="30" width="54" height="3" fill="#0000001c"/><rect x="29" y="20" width="6" height="38" fill="var(--rib)"/><path d="M32 20C24 5 9 8 16 17c3 4 11 3 16 3Zm0 0C40 5 55 8 48 17c-3 4-11 3-16 3Z" fill="var(--rib)" stroke="#0000001f" stroke-width="1"/><circle cx="32" cy="19" r="4" fill="var(--rib)" stroke="#0000002a" stroke-width="1"/></symbol>
+</svg>
+<div class="bg" id="bg" aria-hidden="true"></div>
+<main class="wrap">
+<header class="hero">
+<svg class="garland" viewBox="0 0 800 100" aria-hidden="true">
+<path d="M10 8Q400 112 790 8" fill="none" stroke="#8c4058" stroke-width="1.6" stroke-linecap="round"/>
+<use href="#heart" x="77" y="22" width="22" height="22" style="--hc:#e58ca0"/>
+<use href="#heart" x="194" y="42" width="24" height="24" style="--hc:#c75d7a"/>
+<use href="#heart" x="311" y="54" width="22" height="22" style="--hc:#dcbc7c"/>
+<use href="#heart" x="389" y="57" width="26" height="26" style="--hc:#a63a58"/>
+<use href="#heart" x="467" y="54" width="22" height="22" style="--hc:#e58ca0"/>
+<use href="#heart" x="584" y="42" width="24" height="24" style="--hc:#dcbc7c"/>
+<use href="#heart" x="701" y="22" width="22" height="22" style="--hc:#c75d7a"/>
+</svg>
+<p class="made">Hecho a mano, con todo mi cariño</p>
+<h1>24 días, 24 motivos<br>para sonreír, Eboni<svg viewBox="0 0 64 64" aria-hidden="true"><use href="#heart" style="--hc:#c75d7a"/></svg></h1>
+<svg class="squiggle" width="130" height="14" viewBox="0 0 130 14" aria-hidden="true"><path d="M3 8c8-8 14-8 21 0s14 8 21 0 14-8 21 0 14 8 21 0 14-8 21 0 14 8 18 3" fill="none" stroke="#c7a36a" stroke-width="2.4" stroke-linecap="round"/></svg>
+<p class="subtitle">Un detalle cada día, sin prisa y sin expectativas. Solo porque me gusta conocerte y quería regalarte un motivo distinto para sonreír.</p>
+<p class="intro">Detrás de cada cajita hay una pequeña sorpresa: palabras, música, juegos y planes que algún día podemos compartir. Abrí una cada día y disfrutá el momento. ❤️</p>
+</header>
+<div class="controls">
+<button class="btn primary" id="todayBtn">Abrir sorpresa de hoy</button>
+<button class="btn" id="resetBtn">Reiniciar calendario</button>
+</div>
+<section class="grid" id="grid" aria-label="Calendario de Adviento"></section>
+<p class="note" id="status">Vista de edición activa: los 24 regalos están desbloqueados para que puedas revisarlos. Cambia <code>previewAll</code> a <code>false</code> en el código para volver a desbloquear uno por día desde el 1 de diciembre.</p>
+<footer class="footer">No tenés que responder nada ni sentirte comprometida con este detalle.<br><b>Me basta con que te saque una sonrisa.</b><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#heart" style="--hc:#c75d7a"/></svg></footer>
+</main>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+<div class="panel">
+<div class="seal" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#heart" style="--hc:#ffe3e8"/></svg></div>
+<button class="close" id="closeBtn" aria-label="Cerrar">×</button>
+<div class="day" id="modalDay"></div>
+<h2 id="modalTitle"></h2>
+<div class="body" id="modalBody"></div>
+<div class="small" id="modalExtra"></div>
+<div class="actions"><button class="btn primary" id="doneBtn">Guardar esta sorpresa como abierta</button><button class="btn" id="nextBtn">Siguiente sorpresa →</button></div>
+</div></div>
+<script>
+/*
+  PERSONALIZACIÓN DE REGALOS
+  VISTA DE EDICIÓN: cambia previewAll a false cuando termines de revisar.
+  Para fotos propias, crea una carpeta "imagenes" junto a este HTML y usa rutas
+  relativas, por ejemplo [[IMAGE:Nosotros en Navidad|imagenes/nosotros.jpg]].
+  No hace falta subirlas a internet. Mantén el HTML y la carpeta juntos.
+  Cada línea DÍA indica qué puedes cambiar en esa sorpresa.
+  Para insertar contenido multimedia dentro del texto usa estas etiquetas:
+    [[LINK:Texto del enlace|https://...]]
+    [[IMAGE:Descripción de la imagen|https://.../foto.jpg]]
+    [[AUDIO:https://.../audio.mp3]]
+    [[VIDEO:https://.../video.mp4]]
+  Para archivos en internet, pega una URL pública. Para tus propios archivos,
+  usa una ruta relativa, por ejemplo imagenes/nosotros.jpg o media/audio.mp3.
+  Las imágenes y los controles de audio/video aparecerán dentro de la sorpresa;
+  los enlaces abrirán otra pestaña. Mantén las carpetas junto a este HTML.
+*/
+const gifts = [
+// DÍA 1: cambia el título y la carta de bienvenida; puedes añadir un enlace o una imagen con las etiquetas de arriba.
+["Una carta para empezar","Quería comenzar este calendario diciéndote algo sencillo: Me alegra haberte conocido. Mi niña bonita, quiero que este pequeño calendario de adviento sea mucho más que una cuenta regresiva para navidad. Quiero que cada día encuentres una razón para sonrerír y para recordar lo marvillosa que sos. Así que, durante estos 24 días, quiero regalarte un poquito de cariño, recordarte lo especial que sos y sacarte muchas sonrisas. y si entre todos los deseos navideños puidera pedir uno para nosotros, sería que nunca nos falten las ganas de conocernos, cuidarno, elegirnos y descubrir hasta dónde puede llevarnos algo que nace con ilusion ","Día 1 · Bienvenida a tus 24 días, mi Eboni bonita. Que comience la magia. ❤️"],
+// DÍA 2: escribe canción y artista; agrega un enlace a Spotify/YouTube con [[LINK:Escuchar canción|https://...]].
+["Una canción para ti","Hoy te regalo una canción. No se si te vaya a gustar, pero escuchala pensando que hay alguien que disfruta conocerte, que se ilusiona contigo y que quiere descubrir cada día un poquito más de esa persona tan bonita que sos.\n\nMi elección: Iris Artista: Goo Goo Dolls.\n\n[[LINK:Escuchar la canción en Spotify|https://open.spotify.com/intl-es/track/6vrUTGn5p8IrfTZ0J6sIVM?si=08b2180d04164fd3]]\n\nLa elegí porque me hizo pensar en ti.","Día 2 · Música"],
+// DÍA 3: personaliza el cupón de abrazo; puedes cambiarlo por otro detalle o plan.
+["Un abrazo pendiente","Este cupón vale por un abrazo largo, de esos en los que no hay que decir nada y por un ratito el mundo puede esperar. No tiene fecha de vencimiento; se canjea cuando nos veamos y a vos te nazca. 🤍","Día 3 · Cupón"],
+// DÍA 4: reemplaza el recordatorio por una razón específica que te guste de Eboni.
+["Una razón para sonreír","Me gusta tu manera de ser, la forma en que me  compartís tus cosas y esos pequeños detalles que te hacen única. No necesito tener una lista perfecta para saber que disfruto descubrirte un poquito más cada día.","Día 4 · Un recordatorio"],
+// DÍA 5: edita la lista con cinco cosas personales.
+["Cinco cosas que me gustan de ti","1. Tu sonrisa y la forma en la que se achinan tus ojitos .\n2. La forma en que me cuentas las cosas.\n3. Tu lado tierno y sensible .\n4. La manera en la que puedes ver este mundo y la vida .\n5. Que todavía hay mucho de vos que me falta descubrir.\n\nY seguro mañana encuentro otras cinco. ❤️","Día 5 · Cinco motivos"],
+// DÍA 6: sustituye el meme/GIF por una imagen con [[IMAGE:Un meme para reír|https://.../meme.gif]] o un enlace.
+["Una pausa para reír","La misión de hoy es sencilla: encontrar algo que te haga reír. Puede ser un meme, un video absurdo o una anécdota. Si hoy te saco aunque sea una risita, esta ventanita ya cumplió su trabajo.\n\n[AGREGÁ AQUÍ UN MEME O GIF QUE LE GUSTE].","Día 6 · Humor"],
+// DÍA 7: cambia la propuesta de película; añade el tráiler con [[LINK:Ver tráiler|https://...]].
+["Un día de peliculas","Te propongo una cita: elegimos una película, preparamos algo rico y la vemos. Sin presión por terminarla; si nos gana la conversación, también cuenta como buen plan. 🍿","Día 7 · Un día de películas"],
+// DÍA 8: escribe un mensaje personal o una anécdota compartida.
+["Algo que me nace decirte","Me gusta hablar con vos. Me gusta cuando compartís un pedacito de tu día y cuando podemos pasar de una tontería a una conversación bonita. No quiero apresurar nada; simplemente quería que supieras que valoro esos momentos.","Día 8 · Un pensamiento"],
+// DÍA 9: enlaza al HTML personalizado de la carpeta "Dia 9"; puedes editar ese archivo por separado.
+["Un arreglo especial para vos","Preparé un detalle especial para vos. Abrí esta sorpresa con cariño. 🌷\n\n[[LINK:Ver tu arreglo especial|Dia%209/d_a_9_un_arreglo_especial_para_ti.html]]","Día 9 · Un arreglo especial"],
+// DÍA 10: personaliza la pregunta para iniciar una conversación.
+["Una pregunta bonita","Si pudieras regalarte un día perfecto, sin pendientes ni obligaciones, ¿cómo sería? ¿A dónde irías, qué comerías y con quién te gustaría compartirlo? Me gustaría conocer tu respuesta.","Día 10 · Para conversar"],
+// DÍA 11: el JPEG local se muestra aquí; reemplaza la ruta si cambias el nombre o la ubicación de la foto.
+["Un recuerdo juntos ","Esta foto es una de las primeras que tenemos juntos, es  para recordarte que no hace falta que todos los días sean extraordinarios. A veces un café rico, una canción bonita, una conversación tranquila o un ratito de paz ya hacen que el día valga la pena.\n\n[[IMAGE:Postal del día 11|imagenes/dia%2011.jpeg]]","Día 11 · Postal"],
+// DÍA 12: escribe el postre que quieres compartir; puedes poner enlace a receta con [[LINK:Ver receta|https://...]].
+["Un antojo compartido","Hoy toca elegir postre. Mi propuesta: Tiramisu de la casa del pie . Cuando se pueda, queda pendiente probarlo juntos. Y si elegís otro, acepto recomendaciones. 😌","Día 12 · Algo dulce"],
+// DÍA 13: reemplaza por un mensaje íntimo que quieras dedicarle.
+["Unas líneas para vos","No sé escribir todo lo que quisiera decirte, pero sí sé esto: me gusta la calma de conocerte sin correr, descubrir tus ocurrencias y encontrar motivos para sonreír cuando aparece un mensaje tuyo. Qué bonito que nuestros caminos se hayan cruzado.","Día 13 · Palabras"],
+// DÍA 14: cambia el marcador por [[IMAGE:Fondo de pantalla|https://.../fondo.jpg]] y/o [[LINK:Descargar fondo|https://...]].
+["Un fondo de pantalla","Te preparé un pequeño detalle para tu teléfono: [AGREGÁ AQUÍ EL ENLACE O LA IMAGEN DEL FONDO PERSONALIZADO]. Ojalá te guste y te acompañe en algún momento del día.","Día 14 · Regalo digital"],
+// DÍA 15: personaliza el café o lugar que propones visitar.
+["Un café pendiente","Queda oficialmente pendiente una salida por café. Me gustaría sentarnos sin mirar tanto la hora, hablar de cualquier cosa y dejar que la tarde nos sorprenda. Vos elegís el café; yo invito la conversación. ☕","Día 15 · Un plan"],
+// DÍA 16: escribe un deseo propio para ella o para el año que viene.
+["Un deseo para vos","Mi deseo para vos hoy es que encontrés motivos para sentirte en paz, que te rodeés de personas que te hagan bien y que no olvidés lo valiosa que sos. Ojalá el año que viene te traiga momentos amables y muchas razones para sonreír.","Día 16 · Un deseo"],
+// DÍA 17: cambia las preguntas por un juego o reto; puedes enlazar una lista/quiz.
+["Tres preguntas, sin examen","1. ¿Qué cosa pequeña siempre consigue alegrarte?\n2. ¿Qué lugar te gustaría conocer?\n3. ¿Qué plan sencillo te hace feliz?\n\nCuando querás, me contás tus respuestas. Yo también respondo las tres.","Día 17 · Juego"],
+// DÍA 18: añade una frase, poema o audio con [[AUDIO:https://.../mensaje.mp3]].
+["Un recordatorio amable","No tenés que poder con todo todos los días. También está bien descansar, cambiar de opinión, guardar silencio o pedir compañía. Ojalá hoy te tratés con la misma paciencia y cariño que merecés.","Día 18 · Un respiro"],
+// DÍA 19: cambia el marcador por [[IMAGE:Ilustración de nosotros|https://.../dibujo.png]].
+["Un dibujo de nosotros","Hoy la sorpresa es imaginar una versión ilustrada de nosotros compartiendo un plan sencillo: quizá caminando, tomando café o riéndonos por cualquier tontería. [AGREGÁ AQUÍ UNA ILUSTRACIÓN SI LA PREPARÁS].","Día 19 · Una idea"],
+// DÍA 20: pega el enlace a tu playlist usando [[LINK:Escuchar playlist|https://...]].
+["Una playlist pequeña","Preparé una mini lista para acompañar un viaje, una tarde tranquila o esos ratitos en los que solo querés escuchar música.\n\n[PEGÁ AQUÍ EL ENLACE A TU PLAYLIST].\n\nOjalá encontrés una canción que te guste mucho.","Día 20 · Música"],
+// DÍA 21: personaliza el cupón con una actividad que ambos disfruten.
+["Otro cupón: elegir el plan","Este vale te da el derecho de elegir nuestro próximo plan cuando podamos vernos: café, postre, paseo, película o algo que se te ocurra. Sin apuro; lo importante es que sea un plan que disfrutemos los dos.","Día 21 · Cupón"],
+// DÍA 22: agrega el nombre/enlace del lugar que quieres visitar con [[LINK:Conocer el lugar|https://...]].
+["Un lugar que quiero conocer con vos","Hay lugares que se disfrutan más cuando la compañía es bonita. Me gustaría que algún día eligiéramos un mirador, un parque o un rinconcito tranquilo, lleváramos algo rico y nos quedáramos conversando sin prisa.","Día 22 · Un plan futuro"],
+// DÍA 23: sustituye el marcador por [[AUDIO:https://.../nota-de-voz.mp3]] o un enlace a tu audio.
+["Un mensaje en mi voz","Hoy te dejo un audio cortito. Quiero desearte un día bonito y decirte, con mi propia voz, que me alegra conocerte. [AGREGÁ AQUÍ UN ENLACE AL AUDIO O ENVIÁSELO POR CHAT].","Día 23 · Audio"],
+// DÍA 24: personaliza la carta final y, si quieres, añade una foto con [[IMAGE:Feliz Navidad|https://.../foto.jpg]].
+["La última ventanita","Llegamos al día 24. Gracias por abrir cada ventanita y dejarme compartir estos pequeños detalles con vos. No sé qué forma irá tomando nuestra historia, y no quiero ponerle prisa ni expectativas. Solo quiero seguir conociéndote, compartir más risas, más conversaciones y momentos que se sientan bonitos para ambos.\n\nQue esta Navidad te encuentre rodeada de cariño, calma y cosas que te hagan bien. Y que nunca te falten razones para sonreír.\n\nCon mucho cariño. ❤️","Día 24 · La carta final"]
+];
+const grid=document.getElementById('grid'), modal=document.getElementById('modal');
+let current=0;
+const opened=()=>{try{return JSON.parse(localStorage.getItem('eboni-advent-opened')||'[]')}catch(e){return []}};
+const startDate=new Date(2026,11,1);
+const previewAll=false; // VISTA DE EDICIÓN: true = abre los 24 regalos; cambia a false para activar las fechas.
+const elapsedDays=()=>{const n=new Date(),t=new Date(n.getFullYear(),n.getMonth(),n.getDate()),f=new Date(startDate.getFullYear(),startDate.getMonth(),startDate.getDate());return Math.floor((t-f)/86400000)+1};
+const available=day=>previewAll||elapsedDays()>=day;
+
+function render(){
+ grid.innerHTML='';
+ const done=opened();
+ gifts.forEach((g,i)=>{
+  const day=i+1,ok=available(day),was=done.includes(day);
+  const b=document.createElement('button');
+  b.className='door c'+(i%4)+(!ok?' locked':'')+(ok&&!was?' ready':'')+(was?' opened':'');
+  b.disabled=!ok;
+  b.setAttribute('aria-label',ok?`Día ${day}: ${g[0]}`:`Día ${day}, aún bloqueado`);
+  b.innerHTML=`<span class="in"><svg class="g" viewBox="0 0 64 64"><use href="#${was?'heart':'gift'}"/></svg>${ok?'':'<span class="lock">🔒</span>'}<span class="num">${String(day).padStart(2,'0')}</span><span class="label">${was?'Abierta':(ok?g[0]:'Próximamente')}</span></span>`;
+  b.addEventListener('click',()=>show(i));
+  grid.appendChild(b);
+ });
+}
+function renderGiftBody(text){
+ const body=document.getElementById('modalBody');body.replaceChildren();
+ const tag=/\[\[(LINK|IMAGE|AUDIO|VIDEO):([^\]]+)\]\]/g;let last=0,m;
+ while((m=tag.exec(text))){body.append(document.createTextNode(text.slice(last,m.index)));const parts=m[2].split('|').map(x=>x.trim()),url=parts[parts.length-1];
+  if(m[1]==='LINK'){const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=parts.slice(0,-1).join('|')||url;body.append(a)}
+  else if(m[1]==='IMAGE'){const img=document.createElement('img');img.src=url;img.alt=parts.slice(0,-1).join('|')||'Imagen de la sorpresa';img.loading='lazy';img.style.cssText='display:block;max-width:100%;max-height:320px;object-fit:contain;margin:12px auto;border-radius:6px';body.append(img)}
+  else {const media=document.createElement(m[1]==='AUDIO'?'audio':'video');media.controls=true;media.src=url;media.style.cssText='display:block;max-width:100%;margin:12px auto';if(m[1]==='VIDEO')media.playsInline=true;body.append(media)}
+  last=tag.lastIndex;
+ }
+ body.append(document.createTextNode(text.slice(last)));
+ for(const node of [...body.childNodes])if(node.nodeType===Node.TEXT_NODE&&node.textContent.includes('\n')){const frag=document.createDocumentFragment(),lines=node.textContent.split('\n');lines.forEach((line,i)=>{if(i)frag.append(document.createElement('br'));frag.append(document.createTextNode(line))});node.replaceWith(frag)}
+}
+function show(i){current=i;const g=gifts[i];document.getElementById('modalDay').textContent=g[2];document.getElementById('modalTitle').textContent=g[0];renderGiftBody(g[1]);document.getElementById('modalExtra').textContent='Un detalle preparado con cariño, sin ninguna obligación de responder.';modal.classList.add('show');}
+function close(){modal.classList.remove('show')}
+document.getElementById('closeBtn').onclick=close;
+document.getElementById('doneBtn').onclick=()=>{let a=opened();if(!a.includes(current+1))a.push(current+1);try{localStorage.setItem('eboni-advent-opened',JSON.stringify(a))}catch(e){}render();close()};
+document.getElementById('nextBtn').onclick=()=>{const n=current+1;if(n>=gifts.length){document.getElementById('modalExtra').textContent='Esta es la última sorpresa del calendario. ¡Feliz Navidad!';return}if(available(n+1)){show(n);return}const now=new Date(),unlock=new Date(now.getFullYear(),now.getMonth(),now.getDate()+1),remaining=unlock-now,hours=Math.floor(remaining/3600000),minutes=Math.ceil((remaining%3600000)/60000),label=hours?`${hours} ${hours===1?'hora':'horas'}${minutes?` y ${minutes} ${minutes===1?'minuto':'minutos'}`:''}`:`${minutes} ${minutes===1?'minuto':'minutos'}`;document.getElementById('modalExtra').textContent=`La siguiente sorpresa estará disponible en aproximadamente ${label}, a medianoche (día ${n+1}).`};
+document.getElementById('todayBtn').onclick=()=>{const day=elapsedDays();if(day>=1&&day<=24)show(day-1);else document.getElementById('status').textContent=day<1?'La primera sorpresa se habilita el 1 de diciembre.':'Ya se habilitaron las 24 sorpresas; podés volver a abrir cualquiera desde el calendario.'};
+document.getElementById('resetBtn').onclick=()=>{if(confirm('¿Querés borrar el registro de ventanitas abiertas en este navegador?')){try{localStorage.removeItem('eboni-advent-opened')}catch(e){}render()}};
+modal.addEventListener('click',e=>{if(e.target===modal)close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+render();
+function scheduleMidnightRefresh(){const now=new Date(),next=new Date(now.getFullYear(),now.getMonth(),now.getDate()+1);setTimeout(()=>{render();scheduleMidnightRefresh()},next-now)}
+scheduleMidnightRefresh();
+
+/* ---------- Botón magnético: las cajas listas siguen al cursor ---------- */
+const fine=matchMedia('(hover:hover) and (pointer:fine)').matches, calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function release(d){d.style.setProperty('--x','0px');d.style.setProperty('--y','0px');const n=d.firstElementChild;n.style.setProperty('--ix','0px');n.style.setProperty('--iy','0px')}
+if(fine&&!calm){
+ addEventListener('pointermove',e=>{
+  grid.querySelectorAll('.door.ready').forEach(d=>{
+   const r=d.getBoundingClientRect(),dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height/2),R=Math.max(r.width,r.height)*.85;
+   if(Math.hypot(dx,dy)<R){d.style.setProperty('--x',dx*.28+'px');d.style.setProperty('--y',dy*.28+'px');const n=d.firstElementChild;n.style.setProperty('--ix',dx*.14+'px');n.style.setProperty('--iy',dy*.14+'px')}
+   else if(d.style.getPropertyValue('--x')!=='0px')release(d);
+  });
+ },{passive:true});
+ document.addEventListener('pointerleave',()=>grid.querySelectorAll('.door.ready').forEach(release));
+}
+
+/* ---------- Fondo con parallax ---------- */
+const bg=document.getElementById('bg');
+const specs=[{n:9,sp:.06,t:'blob'},{n:22,sp:.16,t:'♥',s:[16,28],o:[.16,.28],b:2},{n:26,sp:.3,t:'✦',s:[10,20],o:[.35,.7],b:0,c:'#c7a36a'},{n:16,sp:.5,t:'♥',s:[26,46],o:[.22,.38],b:1},{n:7,sp:.85,t:'♥',s:[54,86],o:[.12,.2],b:3}];
+const tones=['#e58ca0','#c75d7a','#f2b6c0','#a63a58','#dcbc7c'];
+const rnd=(a,b)=>a+Math.random()*(b-a);
+let layers=[],mx=0,sy=0,tick=false;
+function build(){
+ bg.innerHTML='';layers=[];
+ const vh=innerHeight,docH=Math.max(document.documentElement.scrollHeight,vh);
+ specs.forEach(s=>{
+  const L=document.createElement('div'),h=(docH-vh)*s.sp+vh*1.2;
+  L.className='layer';L.style.height=h+'px';
+  for(let k=0;k<s.n;k++){
+   const e=document.createElement(s.t==='blob'?'div':'i');
+   e.style.left=rnd(0,96)+'%';e.style.top=rnd(0,h-40)+'px';
+   if(s.t==='blob'){const z=rnd(280,520);e.className='blob';e.style.width=e.style.height=z+'px';e.style.setProperty('--c',['#f7b8c488','#fbe3b866','#ffffff77','#e58ca044'][k%4])}
+   else{e.textContent=s.t;e.style.fontSize=rnd(...s.s)+'px';e.style.opacity=rnd(...s.o);e.style.filter=`blur(${s.b}px)`;e.style.setProperty('--c',s.c||tones[k%tones.length]);e.style.animationDelay=-rnd(0,7)+'s'}
+  }
+  bg.appendChild(L);layers.push([L,s.sp]);
+ });
+ move();
+}
+function move(){tick=false;if(calm)return;layers.forEach(([L,sp])=>{L.style.transform=`translate3d(${mx*sp*-46}px,${-sy*sp}px,0)`})}
+function req(){if(!tick){tick=true;requestAnimationFrame(move)}}
+addEventListener('scroll',()=>{sy=scrollY;req()},{passive:true});
+addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;req()},{passive:true});
+let rs;addEventListener('resize',()=>{clearTimeout(rs);rs=setTimeout(build,200)});
+build();
+if(document.fonts)document.fonts.ready.then(build);
+</script>
+</body>
+</html>
