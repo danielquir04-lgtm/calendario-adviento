@@ -120,7 +120,7 @@ h1 svg{width:.62em;height:.62em;vertical-align:-.04em;margin-left:.1em;animation
 <button class="btn" id="resetBtn">Reiniciar calendario</button>
 </div>
 <section class="grid" id="grid" aria-label="Calendario de Adviento"></section>
-<p class="note" id="status">Vista de edición activa: los 24 regalos están desbloqueados para que puedas revisarlos. Cambia <code>previewAll</code> a <code>false</code> en el código para volver a desbloquear uno por día desde el 1 de diciembre.</p>
+<p class="note" id="status"> <code></code>  <code></code></p>
 <footer class="footer">No tenés que responder nada ni sentirte comprometida con este detalle.<br><b>Me basta con que te saque una sonrisa.</b><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#heart" style="--hc:#c75d7a"/></svg></footer>
 </main>
 <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
@@ -205,7 +205,7 @@ const grid=document.getElementById('grid'), modal=document.getElementById('modal
 let current=0;
 const opened=()=>{try{return JSON.parse(localStorage.getItem('eboni-advent-opened')||'[]')}catch(e){return []}};
 const startDate=new Date(2026,11,1);
-const previewAll=false; // VISTA DE EDICIÓN: true = abre los 24 regalos; cambia a false para activar las fechas.
+const previewAll=false; 
 const elapsedDays=()=>{const n=new Date(),t=new Date(n.getFullYear(),n.getMonth(),n.getDate()),f=new Date(startDate.getFullYear(),startDate.getMonth(),startDate.getDate());return Math.floor((t-f)/86400000)+1};
 const available=day=>previewAll||elapsedDays()>=day;
 
